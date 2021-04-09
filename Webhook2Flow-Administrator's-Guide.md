@@ -25,7 +25,7 @@ In today&#39;s world, customers expect a seamless customer experience - no matte
 
 | **External Services** | **Webhook2Flow Services** |
 | --- | --- |
-| <img src="docs/ExternalServices.png" width="325"> | <img src="docs/Webhook2Flow.png" width="325"> |
+| <img src="https://github.com/jdpond/webhook2flow/blob/master/docs/ExternalServices.png" width="325"> | <img src="https://github.com/jdpond/webhook2flow/blob/master/docs/Webhook2Flow.png" width="325"> |
 
 Webhook2Flow facilitates exposing a service (as a RESTful Web Service using JSON) entirely through flows.  To create this service declaratively (no coding!) you:
 
@@ -98,7 +98,7 @@ NOTE:   If you have granted access to NOTE:   If you have granted access to http
 
 ## About Authentication and Authorization
 
-It is well beyond the scope of this implementation guide to explore the various mechanisms allowed/required in Salesforce for authentication and authorization of services.  In the hated words of our college textbooks, It is &quot;an exercise left for the reader&quot;.  If you are unfamiliar with it, [Enable OAuth Settings for API Integration](https://help.salesforce.com/articleView?id=sf.connected_app_create_api_integration.htm) and [Authorization Through Connected Apps and OAuth 2.0](https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_rest/intro_oauth_and_connected_apps.htm) might be a good place to start.
+It is well beyond the scope of this implementation guide to explore the various mechanisms allowed/required in Salesforce for authentication and authorization of services.  In the hated words of our college textbooks, It is &quot;an exercise left for the reader&quot;.  If you are unfamiliar with it, [Enable OAuth Settings for API Integration](https://help.salesforce.com/articleView?id=sf.connected_app_create_api_integration.htm) and [Authorization Through Connected Apps and OAuth 2.0](https://developer.salesforce.com/https://github.com/jdpond/webhook2flow/blob/master/docs/atlas.en-us.api_rest.meta/api_rest/intro_oauth_and_connected_apps.htm) might be a good place to start.
 
 However, for developers, a quick way to start is to use any of the OpenAPI support tools (e.g., Postman) and create an OATH 2.0 Password Credential and use that to authenticate for development.
 
@@ -117,38 +117,38 @@ In this example, we will use a very basic POST service provided by GitLab as def
 ## Example - Step by Step
 
 1. Create an Autolaunched Flow with the API Name &quot;Test\_Webhook2Flow&quot;
- ![](docs/image2021-2-2_8-30-39.png)
+ ![](https://github.com/jdpond/webhook2flow/blob/master/docs/image2021-2-2_8-30-39.png)
 2. Add the Input Parameters specified in the above
- ![](docs/image2021-2-2_9-9-34.png)
+ ![](https://github.com/jdpond/webhook2flow/blob/master/docs/image2021-2-2_9-9-34.png)
   a. created\_at
- ![](docs/image2021-2-2_9-8-36.png)
+ ![](https://github.com/jdpond/webhook2flow/blob/master/docs/image2021-2-2_9-8-36.png)
   b. updated\_at
- ![](docs/image2021-2-2_9-8-6.png)
+ ![](https://github.com/jdpond/webhook2flow/blob/master/docs/image2021-2-2_9-8-6.png)
   c. email
- ![](docs/image2021-2-2_9-7-29.png)
+ ![](https://github.com/jdpond/webhook2flow/blob/master/docs/image2021-2-2_9-7-29.png)
   d. event\_name (not needed, so not used)
   e. name
- ![](docs/image2021-2-2_9-6-29.png)
+ ![](https://github.com/jdpond/webhook2flow/blob/master/docs/image2021-2-2_9-6-29.png)
   f. username
- ![](docs/image2021-2-2_9-2-52.png)
+ ![](https://github.com/jdpond/webhook2flow/blob/master/docs/image2021-2-2_9-2-52.png)
   g. user\_id
- ![](docs/image2021-2-2_9-5-0.png)
+ ![](https://github.com/jdpond/webhook2flow/blob/master/docs/image2021-2-2_9-5-0.png)
 3. Add the logic needed to the flow to adequately process this request
   a. Do assignments
- ![](docs/image2021-2-2_9-20-31.png)
+ ![](https://github.com/jdpond/webhook2flow/blob/master/docs/image2021-2-2_9-20-31.png)
   b. Complete required flow logic
- ![](docs/image2021-2-2_9-19-49.png)
+ ![](https://github.com/jdpond/webhook2flow/blob/master/docs/image2021-2-2_9-19-49.png)
 4. Test the flow - if it doesn&#39;t work in debug, it won&#39;t work in production either
 5. Activate the flow (cannot run flows that are not active)
- ![](docs/image2021-2-2_12-16-36.png)
+ ![](https://github.com/jdpond/webhook2flow/blob/master/docs/image2021-2-2_12-16-36.png)
 6. Test, Test, Test
   a. From your [SOAP And REST API Testing Tool](https://www.softwaretestinghelp.com/api-testing-tools/) (Note to get the body feedback of the stored contact, the record (NewContact) had checked &quot;Available for output&quot;
- ![](docs/image2021-2-2_13-47-41.png)
+ ![](https://github.com/jdpond/webhook2flow/blob/master/docs/image2021-2-2_13-47-41.png)
   b. Results in Salesforce
- ![](docs/image2021-2-2_13-49-43.png)
+ ![](https://github.com/jdpond/webhook2flow/blob/master/docs/image2021-2-2_13-49-43.png)
 7. Some additional (cheat sheet) used in this example:
   a. Assignments
- ![](docs/image2021-2-2_13-52-6.png)
+ ![](https://github.com/jdpond/webhook2flow/blob/master/docs/image2021-2-2_13-52-6.png)
   b. Formulas used
     i. **FirstName**
 
@@ -201,25 +201,25 @@ Steps:
 5. Add the defined FlowExecutionErrorEvent record variable to the FlowExecutionErrorEvent record collection
 6. TEST
 
-![](docs/image2021-2-2_15-11-6.png)
+![](https://github.com/jdpond/webhook2flow/blob/master/docs/image2021-2-2_15-11-6.png)
 
-![](docs/image2021-2-2_15-11-35.png)
+![](https://github.com/jdpond/webhook2flow/blob/master/docs/image2021-2-2_15-11-35.png)
 
-![](docs/image2021-2-2_15-13-25.png)
+![](https://github.com/jdpond/webhook2flow/blob/master/docs/image2021-2-2_15-13-25.png)
 
-![](docs/image2021-2-2_17-54-47.png)
+![](https://github.com/jdpond/webhook2flow/blob/master/docs/image2021-2-2_17-54-47.png)
 
 If you&#39;re looking for an ErrorId to return, you may want to look at those already defined in your instance at: [https://[yourinstance].my.salesforce.com/services/wsdl/tooling](https://inspiration-power-78282-dev-ed.cs68.my.salesforce.com/services/wsdl/tooling) under \&lt;xsd:simpleType name=&quot;StatusCode&quot;\&gt;.
 
 ## References
 
 - [Enabling Webhooks to Launch Flows](https://quip.com/VoMrASkiH7PO/Enabling-Webhooks-to-Launch-Flows)
-- [Connected Apps](https://developer.salesforce.com/docs/atlas.en-us.securityImplGuide.meta/securityImplGuide/connected_apps.htm)
+- [Connected Apps](https://developer.salesforce.com/https://github.com/jdpond/webhook2flow/blob/master/docs/atlas.en-us.securityImplGuide.meta/securityImplGuide/connected_apps.htm)
 - [Connected App Use Cases](https://help.salesforce.com/articleView?id=connected_app_about.htm&amp;language=en_US)
 - [Create a Connected App](https://help.salesforce.com/articleView?id=connected_app_create.htm&amp;language=en_US)
 -  [Identity Basics Trailhead Module](https://trailhead.salesforce.com/content/learn/modules/identity_basics)
 - [Connected AppBasics](https://trailhead.salesforce.com/en/content/learn/modules/connected-app-basics)
 - [Build a Connected App for API Integration](https://trailhead.salesforce.com/content/learn/projects/build-a-connected-app-for-api-integration)
-- [OAUTH 2.0 Authentication](https://swagger.io/docs/specification/authentication/oauth2/)
+- [OAUTH 2.0 Authentication](https://swagger.io/https://github.com/jdpond/webhook2flow/blob/master/docs/specification/authentication/oauth2/)
 - [OAuth 2.0 Web Server Flow for Web App Integration](https://help.salesforce.com/articleView?id=sf.remoteaccess_oauth_web_server_flow.htm&amp;type=5)
-- [Create a Connected App for Your Dev Hub Org](https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_dev_auth_connected_app.htm)
+- [Create a Connected App for Your Dev Hub Org](https://developer.salesforce.com/https://github.com/jdpond/webhook2flow/blob/master/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_dev_auth_connected_app.htm)
