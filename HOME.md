@@ -1,18 +1,18 @@
-# Webhook2Flow Administrator&#39;s Guide
+# Webhook2Flow Administrator's Guide
 
-**Use Webhook2flow to connect Salesforce Flows to external system&#39;s webhooks**
+**Use Webhook2flow to connect Salesforce Flows to external system's webhooks**
 <img src="https://github.com/jdpond/webhook2flow/blob/master/media/image01.png" width="600">
 
 **Webhook2flow facilitates webhook input processing by creating the interface and processing in Flow builder:**
 
  **Webhook Payload** 
 ---
- **url\_verification** 
+ **url\verification** 
 ```json
     {
         "token": "Jhj5dZrVaK7ZwHHjRyZWjbDl",
         "challenge": "3eZbrw1aBm2rZgRNFdxV2595E9CY3gmdALWMmHkvFXO7tYXAYM8P",
-        "type": "url\_verification"
+        "type": "url\verification"
     }
 ```
 **Define Interface in Flow**
@@ -346,13 +346,13 @@ Couple of notes on the "REAL" payload for the Slack [app\_mention](https://api.s
 1. The above definition is completely wrong.
 2. The "flat" level parameters are:
   1. token
-  2. team\_id
-  3. api\_app\_id
+  2. team_id
+  3. api_app_id
   4. type
-  5. event\_id
-  6. event\_time
-  7. is\_ext\_shared\_channel
-  8. event\_context
+  5. event_id
+  6. event_time
+  7. is_ext_shared_channel
+  8. event_context
 3. There are 4 complex objects in this payload
   1. event - YOU HAVE TO HAVE THIS ONE.  It contains all the real information you are looking for
   2. blocks(collection/array)
@@ -454,7 +454,7 @@ In this example, adding a record caused an error.  This error is returned in the
 
 Steps:
 
-1. Create a FlowExecutionErrorEvent record collection and make that collection "Available for output".  In this example it was named _errorCollection_
+1. Create a FlowExecutionErrorEvent record collection and make that collection "Available for output".  In this example it was named errorCollection_
 2. Create a FlowExecutionErrorEvent record variable to be used in assignments
 3. Introduce Flow logic that detects the error condition (in this example a fault condition from a record insert)
 4. Define the error (two fields in the FlowExecutionErrorEvent record variable- ErrorMessage and ErrorId)
@@ -466,7 +466,7 @@ Steps:
 <img src="https://github.com/jdpond/webhook2flow/blob/master/media/image18.png" width="350"><br/>
 <img src="https://github.com/jdpond/webhook2flow/blob/master/media/image19.png" width="350"><br/>
 
-If you&#39;re looking for an ErrorId to return, you may want to look at those already defined in your instance at: [https://[yourinstance].my.salesforce.com/services/wsdl/tooling](https://inspiration-power-78282-dev-ed.cs68.my.salesforce.com/services/wsdl/tooling) under \&lt;xsd:simpleType name="StatusCode"\&gt;.
+If you're looking for an ErrorId to return, you may want to look at those already defined in your instance at: [https://[yourinstance].my.salesforce.com/services/wsdl/tooling](https://inspiration-power-78282-dev-ed.cs68.my.salesforce.com/services/wsdl/tooling) under \<xsd:simpleType name="StatusCode"\>.
 
 ## References
 
