@@ -471,6 +471,8 @@ Steps:
 <img src="https://github.com/jdpond/webhook2flow/blob/master/media/image19.png" width="350"><br/>
 
 If you're looking for an ErrorId to return, you may want to look at those already defined in your instance at: [https://[yourinstance].my.salesforce.com/services/wsdl/tooling](https://inspiration-power-78282-dev-ed.cs68.my.salesforce.com/services/wsdl/tooling) under \<xsd:simpleType name="StatusCode"\>.
+## Installation
+- [v01.00.00-beta.1](https://login.salesforce.com/packaging/installPackage.apexp?p0=04t3h000004m8lWAAQ) 
 
 ## References
 
