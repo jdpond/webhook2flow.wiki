@@ -201,9 +201,13 @@ For the Slack Mention example, the essential fields are:
 8. **Save Logs** - Webhook2flow has a built in logging capability.  This is useful for debugging - and sometimes to discover what the actual payload is (versus what is published).  Like any logging tool, it consumes space and presents certain security risks.
 
 For the Slack example, slack also requires the Request URL to be verified using challenge flow.  Slack sends an HTTP POST request with a challenge parameter to the URL you&#39;ve specified, and your endpoint must respond with the challenge value. [Learn more.](https://api.slack.com/events/url_verification)  This means your flow needs a challenge path which returns the challenge parameter.  After the challenge has been passed, Slack provides additional information (The Secret) you will use to set up this endpoint.
+
 9. **Signing Algorithm** - The algorithm used to create the hash digest signature (Message Authentication code or MAC) used to validate the message.  Currently supported are: hmacMD5, hmacSHA1,hmacSHA256,and hmacSHA512
+
 10. **Header Signature Parameter** - The name of the parameter passed in the request header that contains the Signature (Hashed Digest) as calculated by the sender to be matched with the one calculated by the receiver. For Slack, the parameter is: "X-Slack-Signature"
+
 11. **Secret** - Confirm each request by verifying its unique signature.  This is copied directly from the initiating webhook configuration
+
 12. **Signature Prefix** - some webhooks pass the Signature with a prefix.  While not used in the Slack example, GitHub uses "sha256=" for digests encrypted as hmacSHA256 and "sha1=" for those using hmacSHA1(GitHub - [Securing your webhooks](https://docs.github.com/en/developers/webhooks-and-events/securing-your-webhooks))
 
  There are other parameters that may be necessary to verify the unique signature.  For the Slack example, see [Verifying requests from Slack](https://api.slack.com/authentication/verifying-requests-from-slack), They include:
